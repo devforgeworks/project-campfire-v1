@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Mini DnD</title>
+  </head>
+  <body>
+    <div class="game-wrapper">
+      <div class="game-content">
+        <button id="d20">Roll Dice</button>
+        <div class="dice-log">
+          <p id="diceLog"></p>
+        </div>
+
+        <div class="player-enemy-life">
+          <div class="enemy-life">
+            <h2>Enemy HP</h2>
+            <h2 id="enHp"></h2>
+          </div>
+
+          <div class="player-life">
+            <h2>Player HP</h2>
+            <h2 id="plHp"></h2>
+          </div>
+        </div>
+
+        <button id="reset">Reset</button>
+      </div>
+      <div class="textStuff">
+        <h4>stats</h4>
+        <h4>Combat Log</h4>
+      </div>
+
+      <div class="comLogWrapper">
+        <div class="playerStats">
+          <div class="playerStat STR">
+            <p>STR:</p>
+            <p id="str"></p>
+            <button class="statBtn" id="incStr">+</button>
+          </div>
+          <div class="playerStat DEX">
+            <p>DEX:</p>
+            <p id="dex"></p>
+            <button class="statBtn" id="incDex">+</button>
+          </div>
+          <div class="playerStat INT">
+            <p>INT:</p>
+            <p id="int"></p>
+            <button class="statBtn" id="incInt">+</button>
+          </div>
+          <div class="playerStat VIT">
+            <p>VIT:</p>
+            <p id="vit"></p>
+            <button class="statBtn" id="incVit">+</button>
+          </div>
+        </div>
+        <div id="comLog"></div>
+      </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
